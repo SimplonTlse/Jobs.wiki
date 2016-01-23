@@ -3,6 +3,11 @@
 - ajouter une brève description du métier (3 lignes max)
 - le titre doit être un lien vers la page correspondante dans le dossier `jobs`
 
+#### Ex :
+```
+[Développeur Web](jobs/developpeur_web.md) : Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+```
+
 ### Dans le fichier correspondant à votre métier dans le dossier `jobs`
 ex pour Développeur Web : `~/jobs/jobs/developpeur_web.md` 
 - ajouter une description plus élaborée
@@ -20,3 +25,5 @@ ex pour Développeur Web : `~/jobs/jobs/developpeur_web.md`
 Utilisez un language simple, qui puisser être compris par des non-techniciens.
 
 Soignez vos messages de commit, et prêtez attention aux fichiers que vous ajoutez. 
+
+Relisez vous avant de commiter et faites également relire à vos camarades (critiques constructives), et restez concis.
