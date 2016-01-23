@@ -1,6 +1,7 @@
 ## Suivant le métier qui vous a été assigné, vous devrez :
 ### Dans le README.md
 - ajouter une brève description du métier (3 lignes max)
+- le titre doit être un lien vers la page correspondante dans le dossier `jobs`
 
 ### Dans le fichier correspondant à votre métier dans le dossier `jobs`
 ex pour Développeur Web : `~/jobs/jobs/developpeur_web.md` 
