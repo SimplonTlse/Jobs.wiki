@@ -1,5 +1,10 @@
 ## Suivant le métier qui vous a été assigné, vous devrez :
-- ajouter une description du métier
+### Dans le README.md
+- ajouter une brève description du métier (3 lignes max)
+
+### Dans le fichier correspondant à votre métier dans le dossier `jobs`
+ex pour Développeur Web : `~/jobs/jobs/developpeur_web.md` 
+- ajouter une description plus élaborée
 - donner un indice de la demande nationale et régionale
 - donner un salaire indicatif
 - le classer selon la [nomenclature retenue par l'Etat](http://www.metiers.internet.gouv.fr/)
