@@ -15,6 +15,7 @@ ex pour Développeur Web : `~/jobs/jobs/developpeur_web.md`
 - ajouter une description plus élaborée
 - donner un indice de la demande nationale et régionale
 - donner un salaire indicatif
+- référencer des exemples via le compte Twitter de professionnel
 - le classer selon la [nomenclature retenue par l'Etat](http://www.metiers.internet.gouv.fr/)
 
 ## Modus operandi
